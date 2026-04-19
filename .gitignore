@@ -4,3 +4,5 @@ __pycache__/
 out
 website/
 docs-minimind/
+config.bat
+node_modules
